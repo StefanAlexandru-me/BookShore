@@ -1,0 +1,14 @@
+# Build directories
+build/
+cmake-build-*/
+out/
+
+# Runtime local Obsidian vault (auto-generated on first launch)
+Vault/
+
+# Editor / IDE / OS artifacts
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+imgui.ini
